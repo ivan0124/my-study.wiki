@@ -38,3 +38,5 @@ $export LD_LIBRARY_PATH=$(pwd)
 $cd ../client
 $mosquitto_pub -t iot -m "temp 26" -h 139.162.35.49
 </pre>
+
+[MQTT_PublishFlow](http://139.162.35.49/image/IoT/MQTT_PublishFlow)
