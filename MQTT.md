@@ -23,7 +23,7 @@ $make
 $mosquitto -v -d
 </pre>
 
-5. run client to `subscribe` `MQTT topic`, topic name is `iot` . the `MQTT broker` address is `139.162.35.49`
+5. run `mosquitto_sub` to `subscribe` `MQTT topic`, topic name is `iot` . the MQTT broker address is `139.162.35.49`
 <pre>
 $cd lib
 $export LD_LIBRARY_PATH=$(pwd)
@@ -31,8 +31,7 @@ $cd ../client
 $mosquitto_sub -v -t iot -h 139.162.35.49
 </pre>
 
-6. run client to `publish` `MQTT topic`, topic name is `iot` and topic message is `temp 26`. the MQTT broker address is `139.162.35.49`
-<pre>
+6. run `mosquitto_pub` to `publish` `MQTT topic`, topic name is `iot` and topic message is `temp 26`. the MQTT broker address is `139.162.35.49`
 <pre>
 $cd lib
 $export LD_LIBRARY_PATH=$(pwd)
