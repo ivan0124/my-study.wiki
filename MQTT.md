@@ -22,3 +22,20 @@ $make
 <pre>
 $mosquitto -v -d
 </pre>
+
+5. run client to `subscribe` `MQTT topic`, topic name is `iot` . the `MQTT broker` address is `139.162.35.49`
+<pre>
+$cd lib
+$export LD_LIBRARY_PATH=$(pwd)
+$cd ../client
+$mosquitto_sub -v -t iot -h 139.162.35.49
+</pre>
+
+6. run client to `publish` `MQTT topic`, topic name is `iot` and topic message is `temp 26`. the MQTT broker address is `139.162.35.49`
+<pre>
+<pre>
+$cd lib
+$export LD_LIBRARY_PATH=$(pwd)
+$cd ../client
+$mosquitto_pub -t iot -m "temp 26" -h 139.162.35.49
+</pre>
