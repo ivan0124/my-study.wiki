@@ -39,7 +39,7 @@ $cd ../client
 $mosquitto_pub -t iot -m "temp 26" -h 139.162.35.49
 </pre>
 
-7. use `tcpdump` to capture MQTT packets. ex:capture packets on `eth0`
+7. use `tcpdump` to capture MQTT packets. ex:capture packets on `eth0` and write to file `MQTT_PublishFlow.pcap`
 <pre>
 $tcpdump -i eth0 -s 1500 -w /tmp/MQTT_PublishFlow.pcap
 </pre>
