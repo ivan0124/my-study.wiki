@@ -16,7 +16,7 @@ $cmake mosquitto-1.4.1
 $make
 </pre>
 
-3. find build result  `mosquitto`, `mosquitto_pub`, `mosquitto_sub` 
+3. find build result  `mosquitto`, `mosquitto_pub`, `mosquitto_sub` and `libmosquitto.so.1`
 
 4. run MQTT broker `mosquitto` in background
 <pre>
