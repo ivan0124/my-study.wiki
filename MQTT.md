@@ -43,4 +43,6 @@ $mosquitto_pub -t iot -m "temp 26" -h 139.162.35.49
 <pre>
 $tcpdump -i eth0 -s 1500 -w /tmp/MQTT_PublishFlow.pcap
 </pre>
-[MQTT_PublishFlow](http://139.162.35.49/image/IoT/MQTT_PublishFlow.pcap)
+![result link](http://139.162.35.49/image/IoT/MQTT_PublishFlow.png)
+
+8. These files for your reference: [MQTT_PublishFlow,pcap](http://139.162.35.49/image/IoT/MQTT_PublishFlow.pcap) [MQTT_SubscribeFlow,pcap](http://139.162.35.49/image/IoT/MQTT_SubscribeFlow.pcap)
