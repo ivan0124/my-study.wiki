@@ -11,6 +11,5 @@ $sudo apt-get install uuid-dev
 <pre>
 $tar xvzf mosquitto-1.4.1.tar.gz
 $cmake mosquitto-1.4.1
-$cd mosquitto-1.4.1
 $make
 </pre>
