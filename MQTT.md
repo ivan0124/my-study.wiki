@@ -7,7 +7,7 @@ $sudo apt-get install libc-ares-dev
 $sudo apt-get install uuid-dev
 </pre>
 
-* How to build mosquitto-1.4.1.tar.gz
+* How to build source code `mosquitto-1.4.1.tar.gz`
 <pre>
 $tar xvzf mosquitto-1.4.1.tar.gz
 $cmake mosquitto-1.4.1
