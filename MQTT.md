@@ -18,7 +18,7 @@ $make
 
 3. find build result  `mosquitto`, `mosquitto_pub`, `mosquitto_sub` 
 
-4. run `MQTT broker` in background
+4. run MQTT broker `mosquitto` in background
 <pre>
 $mosquitto -v -d
 </pre>
