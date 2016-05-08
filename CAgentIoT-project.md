@@ -16,3 +16,5 @@ $cd ./CAgentIoT/Library3rdParty/mosquitto-1.3.4
 $make
 $make install
 </pre>
+
+4. replace `~/CAgentIoT/Library/Log/build.sh` by [build.sh](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/build.sh)
