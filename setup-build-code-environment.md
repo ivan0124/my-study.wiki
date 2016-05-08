@@ -1,4 +1,4 @@
-1. check out source code
+1. check out source code in `Ubuntu 14.04 32bit`
 <pre>
 svn co https://172.20.2.44/svn/SUSIAccess/SA3.1/trunk/Agent/CAgentIoT
 </pre>
