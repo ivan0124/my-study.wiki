@@ -18,3 +18,9 @@ $make install
 </pre>
 
 4. replace `~/CAgentIoT/Library/Log/build.sh` by [build.sh](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/build.sh)
+
+5. start to build code
+<pre>
+$cd ~/CAgentIoT/build/Standard
+$sudo ./autobuild_autotools.sh 3.1.30 wise-3310
+</pre>
