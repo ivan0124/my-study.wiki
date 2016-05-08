@@ -24,3 +24,8 @@ $make install
 $cd ~/CAgentIoT/build/Standard
 $sudo ./autobuild_autotools.sh 3.1.30 wise-3310
 </pre>
+
+6. checkout the build result
+<pre>
+$cd ~/CAgentIoT/Release/AgentService
+</pre>
