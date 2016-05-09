@@ -29,3 +29,6 @@ $sudo ./autobuild_autotools.sh 3.1.30 wise-3310
 <pre>
 $cd ~/CAgentIoT/Release/AgentService
 </pre>
+
+7. specify server address in `agent_config.xml`
+![image result](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/cagent_20160509_2.png)
