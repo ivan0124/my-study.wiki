@@ -37,3 +37,9 @@ $cd ~/CAgentIoT/Release/AgentService
 8.connect to `WISE-PaaS` and add device by `DevID` which can be found in `agent_config.xml`
 
 ![image result](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/cagent_20160509_4.png)
+
+9. run `cagent` and check the `WISE-PaaS`
+<pre>
+$cd ~/CAgentIoT/Release/AgentService
+$sudo ./cagent
+</pre>
