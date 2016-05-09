@@ -31,7 +31,9 @@ $cd ~/CAgentIoT/Release/AgentService
 </pre>
 
 7. specify `WISE-PaaS` server address in `agent_config.xml`
+
 ![image result](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/cagent_20160509_2.png)
 
 8.connect to `WISE-Pass` and add device by `DevID` in `agent_config.xml`
+
 ![image result](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/cagent_20160509_4.png)
