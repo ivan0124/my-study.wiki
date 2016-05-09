@@ -40,5 +40,5 @@ $cd ~/CAgentIoT/Release/AgentService
 $sudo ./cagent
 </pre>
 
-9. check the `WISE-PaaS` and you can see the on the web page.
+9. check the `WISE-PaaS` and you can see the `device` on the web page.
 ![image result](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/cagent_20160509_5.png)
