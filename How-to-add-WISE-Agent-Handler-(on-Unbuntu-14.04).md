@@ -44,3 +44,7 @@ module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
 
 7. in `~CAgentIoT/Modules/MyHandler/`, modify MyHandler `Makefile.am`
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_5.png)
+
+8. check the build result in `~/CAgentIoT/Release/AgentService/module`. 
+
+   we can find `MyHandler.so` and `MyHandler.so.3.1.30.5318`
