@@ -14,15 +14,7 @@ $tar xvzf MyHandler.tar.gz
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_8.png)
 
 5. in directory `~CAgentIoT`, modify `common_config.mk` for top-level Makefile
-<pre>
-...
-module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
-                 ...
-                 $(MODULE_DIR)/MyHandler \
-                 ...
-...
-</pre>
-![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_3.png)
+![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_9.png)
 
 6. in `~CAgentIoT/build/Standard/config/module/linux`, add `MyHandler` in `module_config.xml`
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_4.png)
