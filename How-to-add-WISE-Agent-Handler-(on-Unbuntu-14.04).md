@@ -2,7 +2,7 @@
 <pre>
 $svn co https://172.20.2.44/svn/SUSIAccess/SA3.1/trunk/Agent/CAgentIoT
 </pre>
-2. untar [MyHandler.tar.gz](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/MyHandler.tar.gz) into `~/CAgentIoT/Modules`
+2. untar [MyHandler.tar.gz](http://139.162.35.49/image/IoT/MyHandler.tar.gz) into `~/CAgentIoT/Modules`
 <pre>
 $cd ~/CAgentIoT/Modules
 $tar xvzf MyHandler.tar.gz
