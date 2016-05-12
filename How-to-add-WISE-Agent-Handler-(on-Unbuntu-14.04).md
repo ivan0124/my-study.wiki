@@ -22,12 +22,19 @@ $tar xvzf MyHandler.tar.gz
 7. in `~CAgentIoT/Modules/MyHandler/`, modify MyHandler `Makefile.am`
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_11.png)
 
-8. check the build result in `~/CAgentIoT/Release/AgentService/module`. 
+8. build code
+<pre>
+$cd ~/CAgentIoT/build/Standard
+$sudo ./autobuild.sh
+</pre>
+9. check the build result in `~/CAgentIoT/Release/AgentService/module`. 
 
    we can find `MyHandler.so` and `MyHandler.so.3.1.30.5318`
 
-9. in the `~/CAgentIoT/Release/AgentService`, run `sudo ./cagent`. 
-
-   we can find `MyHandler log`
+10. run WISE Agent, we can find MyHandler log.
+<pre>
+$cd ~/CAgentIoT/Release/AgentService
+$sudo ./cagent 
+</pre>
   
    ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_6.png)
