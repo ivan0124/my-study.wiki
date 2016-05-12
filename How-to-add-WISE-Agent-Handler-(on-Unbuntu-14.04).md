@@ -48,3 +48,7 @@ module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
 8. check the build result in `~/CAgentIoT/Release/AgentService/module`. 
 
    we can find `MyHandler.so` and `MyHandler.so.3.1.30.5318`
+
+9. in the `~/CAgentIoT/Release/AgentService`, run `sudo ./cagent`. 
+
+   we can find `MyHandler log`
