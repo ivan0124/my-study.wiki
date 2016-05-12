@@ -13,5 +13,5 @@ $tar xvzf MyHandler.tar.gz
 4. in directory `~CAgentIoT`, modify `configure.ac` to generate `Makefile` of `MyHandler` module
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_2.png)
 
-5. in directory `~CAgentIoT`, modify `common_config.mk` to top-level Makefile
+5. in directory `~CAgentIoT`, modify `common_config.mk` for top-level Makefile
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_3.png)
