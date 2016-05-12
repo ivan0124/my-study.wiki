@@ -38,3 +38,6 @@ module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
 ...
 </pre>
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_3.png)
+
+6. in `~CAgentIoT/build/Standard/config/module/linux`, add `MyHandler` in `module_config.xml`
+![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_4.png)
