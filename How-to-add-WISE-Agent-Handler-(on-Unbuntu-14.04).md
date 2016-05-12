@@ -33,6 +33,8 @@ $cd ~/CAgentIoT/Release/AgentService/module
 $ls 
 </pre>
 
+   ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_12.png)
+
 10. run WISE Agent, we can find MyHandler log.
 <pre>
 $cd ~/CAgentIoT/Release/AgentService
