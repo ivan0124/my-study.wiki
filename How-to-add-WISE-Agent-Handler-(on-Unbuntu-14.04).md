@@ -17,7 +17,7 @@ $tar xvzf MyHandler.tar.gz
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_9.png)
 
 6. in `~CAgentIoT/build/Standard/config/module/linux`, add `MyHandler` in `module_config.xml`
-![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_4.png)
+![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_10.png)
 
 7. in `~CAgentIoT/Modules/MyHandler/`, modify MyHandler `Makefile.am`
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_5.png)
