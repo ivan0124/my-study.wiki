@@ -52,3 +52,5 @@ module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
 9. in the `~/CAgentIoT/Release/AgentService`, run `sudo ./cagent`. 
 
    we can find `MyHandler log`
+  
+   ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_6.png)
