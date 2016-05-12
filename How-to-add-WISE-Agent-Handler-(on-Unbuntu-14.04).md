@@ -41,3 +41,6 @@ module_LIBDIR := $(MODULE_DIR)/MonitoringHandler \
 
 6. in `~CAgentIoT/build/Standard/config/module/linux`, add `MyHandler` in `module_config.xml`
 ![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_4.png)
+
+7. in `~CAgentIoT/Modules/MyHandler/`, modify MyHandler `Makefile.am`
+![link image](https://github.com/ivan0124/my-study/blob/master/CAgentIoT/image/MyHandler_20160512_5.png)
