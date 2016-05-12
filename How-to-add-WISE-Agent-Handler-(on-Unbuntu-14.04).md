@@ -27,9 +27,11 @@ $tar xvzf MyHandler.tar.gz
 $cd ~/CAgentIoT/build/Standard
 $sudo ./autobuild.sh
 </pre>
-9. check the build result in `~/CAgentIoT/Release/AgentService/module`. 
-
-   we can find `MyHandler.so` and `MyHandler.so.3.1.30.5318`
+9. check the build code result, we can find `MyHandler.so` and `MyHandler.so.3.1.30.5318`
+<pre>
+$cd ~/CAgentIoT/Release/AgentService/module
+$ls 
+</pre>
 
 10. run WISE Agent, we can find MyHandler log.
 <pre>
