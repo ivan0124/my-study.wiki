@@ -7,4 +7,4 @@ $svn co https://172.20.2.44/svn/SUSIAccess/SA3.1/trunk/Agent/CAgentIoT
 $cd ~/CAgentIoT/Modules
 $tar xvzf MyHandler.tar.gz
 </pre>
-1. in directory `~CAgentIoT` add `MyHandler` module in `Makefile.am`, `common_config.mk` and `configure.ac`
+3. in directory `~CAgentIoT` modify `Makefile.am`, `common_config.mk` and `configure.ac` to build `MyHandler` module
