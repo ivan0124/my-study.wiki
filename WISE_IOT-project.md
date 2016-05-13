@@ -1,1 +1,1 @@
-* [[Ubuntu 14.04 platform]]
+* [[Ubuntu 14.04 Platform]]
