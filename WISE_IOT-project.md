@@ -1,1 +1,1 @@
-* [[Setup build environment on Ubuntu 14.04 ]]
+* [[How to setup build environment on Ubuntu 14.04 ]]
