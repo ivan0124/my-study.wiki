@@ -1,1 +1,1 @@
-* [[Ubuntu 14.04 Platform]]
+* [[Setup build environment on Ubuntu 14.04 ]]
