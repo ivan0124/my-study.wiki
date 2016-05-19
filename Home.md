@@ -3,4 +3,4 @@ Welcome to the protocol-study wiki!
 * [[CAgentIoT project]]
 * [[WISE_IOT project]]
 * [autotool](https://github.com/ivan0124/my-study/blob/master/autotool_hello/README.md)
-* [How to install NFS server and share directory to WISE-3310 board]
+* [[How to install NFS server and share directory to WISE-3310 board]]
