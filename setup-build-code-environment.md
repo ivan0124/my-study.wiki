@@ -7,7 +7,7 @@ svn co https://172.20.2.44/svn/SUSIAccess/SA3.1/trunk/Agent/CAgentIoT
 <pre>
 $ ./CAgentIoT/build/Standard/script/Ubuntu/pre-install_chk.sh -devel
 $ sudo apt-get install build-essential libssl-dev libc-ares-dev uuid-dev autotools-dev autoconf libxml2-dev libcurl4-openssl-dev libx11-dev libxext-dev libmodbus-dev
-$ sudo apt-get install mosquitto-dev
+$ sudo apt-get install mosquitto-dev libtool
 </pre>
 
 3. install MQTT `mosquitto` build code header
