@@ -38,7 +38,7 @@ $ sudo apt-get install nfs-common
 $ mkdir -p /mnt/nfs/var/nfsshare
 </pre>
 
-3.on the board(`192.168.0.1`), mount the directory
+3. on the board(`192.168.0.1`), mount the directory
 <pre>
 $ mount -t nfs 192.168.0.11:/var/nfsshare /mnt/nfs/var/nfsshare/
 </pre> 
