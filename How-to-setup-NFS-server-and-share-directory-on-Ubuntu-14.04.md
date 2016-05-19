@@ -19,3 +19,8 @@ $ chmod -R 777 /var/nfsshare/
 <pre>
 /var/nfsshare    192.168.0.*(rw,sync,no_root_squash,no_all_squash)
 </pre>
+
+4. restart NFS server
+<pre>
+$ /etc/init.d/nfs-kernel-server restart
+</pre>
