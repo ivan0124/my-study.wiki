@@ -3,7 +3,7 @@
 
   want to share PC(`192.168.0.11`) directory `/var/nfsshare` to board(`192.168.0.1`)
 
-# How to install NFS server and share directory
+# How to share NFS directory
 1. install NFS
 <pre>
 $ sudo apt-get install nfs-kernel-server nfs-common
