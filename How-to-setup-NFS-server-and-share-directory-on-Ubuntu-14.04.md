@@ -38,6 +38,11 @@ $ sudo apt-get install nfs-common
 $ mkdir -p /mnt/nfs/var/nfsshare
 </pre>
 
-3. add some file in PC(`192.168.0.11`) `/var/nfsshare` 
+3.on the board(`192.168.0.1`), mount the directory
+<pre>
+$ mount -t nfs 192.168.0.11:/var/nfsshare /mnt/nfs/var/nfsshare/
+</pre> 
+
+4. add some file in PC(`192.168.0.11`) `/var/nfsshare` 
 
    then you can see same files in the board(`192.168.0.1`) `mnt/nfs/var/nfsshare`
