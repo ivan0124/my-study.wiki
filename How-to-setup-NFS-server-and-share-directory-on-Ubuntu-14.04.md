@@ -1,7 +1,9 @@
-* Environment : PC IP: `192.168.0.11`, board IP: `192.168.0.1`
+# Environment : 
+  PC IP: `192.168.0.11`, board IP: `192.168.0.1`
 
   want to share PC(`192.168.0.11`) directory `/var/nfsshare` to board(`192.168.0.1`)
 
+# How to install NFS server and share directory
 1. install NFS
 <pre>
 $ sudo apt-get install nfs-kernel-server nfs-common
@@ -24,3 +26,5 @@ $ chmod -R 777 /var/nfsshare/
 <pre>
 $ /etc/init.d/nfs-kernel-server restart
 </pre>
+
+# How to test
