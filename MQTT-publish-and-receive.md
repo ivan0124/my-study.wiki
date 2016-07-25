@@ -1,0 +1,46 @@
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20160725_NodeRed_2.png)
+
+**Source code**
+```json
+[{"id":"5f6f31e1.294cd",
+  "type":"debug",
+  "z":"5a47b09e.8dda48",
+  "name":"",
+  "active":true,
+  "console":"true",
+  "complete":"payload",
+  "x":525,
+  "y":59,"wires":[]
+ },
+ {"id":"c82194b9.b392f",
+  "type":"trigger",
+  "z":"5a47b09e.8dda48",
+  "op1":"1xxx",
+  "op2":"0000",
+  "op1type":"pay",
+  "op2type":"val",
+  "duration":"500",
+  "extend":false,
+  "units":"ms",
+  "reset":"1111",
+  "name":"",
+  "x":317,
+  "y":59,
+  "wires":[["5f6f31e1.294cd"]]
+ },
+ {"id":"bc5105b2.c66c68",
+  "type":"inject",
+  "z":"5a47b09e.8dda48",
+  "name":"",
+  "topic":"",
+  "payload":"",
+  "payloadType":"date",
+  "repeat":"",
+  "crontab":"",
+  "once":false,
+  "x":111,
+  "y":60,
+  "wires":[["c82194b9.b392f"]]
+  }
+]
+```
