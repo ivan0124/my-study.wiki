@@ -1,4 +1,4 @@
-![result link](https://github.com/ivan0124/my-study/blob/master/image/20160725_NodeRed_5.png)
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20160725_NodeRed_6.png)
 
 **Source code**
 ```json
