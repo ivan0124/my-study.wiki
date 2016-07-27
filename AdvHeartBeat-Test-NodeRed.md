@@ -5,6 +5,8 @@
 * [[Check Connect Version: 0000000BAB4231C8]]
 * [[Check Connect Version: 0000000BAB548765]]
 * [[Check HeartBeat Period]]
+* [[Check HeartBeat Period: 0000000BAB4231C8]]
+* [[Check HeartBeat Period: 0000000BAB548765]]
 * [[Set/Get HeartBeat, Re-Connect, Get Capability]]
 * [[Set/Get HeartBeat, Re-Connect, Get Capability: 0000000BAB4231C8]]
 * [[Set/Get HeartBeat, Re-Connect, Get Capability: 0000000BAB548765]]
