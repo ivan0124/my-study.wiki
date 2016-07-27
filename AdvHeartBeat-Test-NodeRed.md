@@ -3,3 +3,4 @@
 * [[Linux Agent without Heart Beat: 0000000BAB548765]]
 * [[Check Connect Version]]
 * [[Check HeartBeat Period]]
+* [[Set/Get HeartBeat, Re-Connect, Get Capability]]
