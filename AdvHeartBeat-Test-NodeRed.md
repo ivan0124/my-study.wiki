@@ -2,6 +2,8 @@
 * [[Windows Agent with Heart Beat: 0000000BAB4231C8]]
 * [[Linux Agent without Heart Beat: 0000000BAB548765]]
 * [[Check Connect Version]]
+* [[Check Connect Version: 0000000BAB4231C8]]
+* [[Check Connect Version: 0000000BAB548765]]
 * [[Check HeartBeat Period]]
 * [[Set/Get HeartBeat, Re-Connect, Get Capability]]
 * [[Set/Get HeartBeat, Re-Connect, Get Capability: 0000000BAB4231C8]]
