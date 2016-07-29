@@ -1,4 +1,5 @@
 * [[Example 1]]
+* [[MCU debug example]]
 * [[MQTT publish and receive]]
 * [[MQTT parse receive topic]]
 * [[MQTT parse receive payload]]
