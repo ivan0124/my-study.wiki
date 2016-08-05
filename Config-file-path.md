@@ -6,5 +6,5 @@ $ sudo vi /usr/lib/SNModuleConfig.ini
 
 2. libMqttDrv.so config
 <pre>
-$ sudo vi /usr/lib/SNModuleConfig.ini
+$ sudo vi /usr/lib/Advantech/iotgw/mqtt_sub.conf
 </pre>
