@@ -4,7 +4,7 @@
 $ ./advconf.sh
 </pre>
 
-2. install code
+2. install
 <pre>
 $ sudo ./.sennet-wise_3310-1.3.00.0411.run
 </pre>
