@@ -6,4 +6,4 @@ Welcome to the my-study wiki!
 * [[How to install NFS server and share directory to WISE-3310 board]]
 * [[Node-Red Example]]
 * [[AdvHeartBeat Test NodeRed]]
-* [[C language call Python script]]
+* [C language call Python script](https://github.com/ivan0124/my-study/tree/master/c_call_python)
