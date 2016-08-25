@@ -23,4 +23,6 @@ $sudo npm install -g --unsafe-perm node-red
 # Check Node-Red is working
 <pre>
 $ node-red
+then use browser to navigate
+http://127.0.0.1:1880/
 </pre>
