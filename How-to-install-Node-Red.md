@@ -1,4 +1,5 @@
 # Install Node.js
+Refs: http://www.hostingadvice.com/how-to/install-nodejs-ubuntu-14-04/
 <pre>
 $sudo apt-get install nodejs
 $sudo apt-get install npm
