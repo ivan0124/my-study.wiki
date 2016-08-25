@@ -14,11 +14,7 @@ $ npm -v
 1.3.10
 </pre>
 
-# How to test
-1. download source code from `http://mosquitto.org/files/source/mosquitto-1.4.1.tar.gz`
-2. build source code `mosquitto-1.4.1.tar.gz`
+# How to install Node-Red
 <pre>
-$tar xvzf mosquitto-1.4.1.tar.gz
-$cmake mosquitto-1.4.1
-$make
+$sudo npm install -g --unsafe-perm node-red
 </pre>
