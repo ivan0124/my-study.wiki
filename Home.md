@@ -12,3 +12,4 @@ Welcome to the my-study wiki!
 * [Python wrap as NodeRed](https://github.com/ivan0124/my-study/tree/master/NodeRed_call_python)
 * [TensorFlow hello sample](https://github.com/ivan0124/my-study/tree/master/TF_hello)
 * [How to use TensorBoard](https://github.com/ivan0124/my-study/tree/master/TF_hello)
+* [Machine Learning my-PLA Node-Red example](https://github.com/ivan0124/my-study/tree/master/NodeRed_PLA)
