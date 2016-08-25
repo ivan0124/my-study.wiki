@@ -19,3 +19,8 @@ Refs: http://nodered.org/docs/getting-started/installation.html
 <pre>
 $sudo npm install -g --unsafe-perm node-red
 </pre>
+
+# Check Node-Red is working
+<pre>
+$ node-red
+</pre>
