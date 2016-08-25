@@ -15,6 +15,7 @@ $ npm -v
 </pre>
 
 # How to install Node-Red
+Refs: http://nodered.org/docs/getting-started/installation.html
 <pre>
 $sudo npm install -g --unsafe-perm node-red
 </pre>
