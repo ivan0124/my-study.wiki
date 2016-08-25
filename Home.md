@@ -1,5 +1,6 @@
 Welcome to the my-study wiki!
 * [[MQTT]]
+* [[How to install Node-Red]]
 * [[CAgentIoT project]]
 * [[WISE_IOT project]]
 * [autotool](https://github.com/ivan0124/my-study/blob/master/autotool_hello/README.md)
