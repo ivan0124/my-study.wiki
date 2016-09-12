@@ -10,3 +10,4 @@ C:\Program Files (x86)\Advantech\RMM3.1\NonServiceStart
 </pre>
 
 3. How to stop agent service
+![image link](https://github.com/ivan0124/my-study/blob/master/image/stop_service_steps.png)
