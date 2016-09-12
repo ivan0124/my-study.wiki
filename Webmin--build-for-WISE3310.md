@@ -8,3 +8,10 @@ $ svn co https://172.20.2.44/svn/essrisc/iMX6/Linux/Gateway/WISE-3310/fsl-yocto-
 $ cd ./fsl-release-bsp
 $ source fsl-setup-release.sh -b build -e x11
 </pre>
+
+3. modify `./fsl-release-bsp/build/conf/local.conf` to build WIES3310.content as below.
+<pre>
+...
+MACHINE ??= 'imx6qwise3310'
+...
+</pre>
