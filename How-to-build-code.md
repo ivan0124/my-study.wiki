@@ -1,1 +1,2 @@
-[[Linux x86]]
+* [[Linux x86]]
+* [[Yocto ARM]]
