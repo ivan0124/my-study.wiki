@@ -10,10 +10,10 @@ step2. write `step1` module.info's `category=test` to `/lang/en`. so add below i
 category_test=Test
 </pre>
 
-Step3. clear module.info cache
+step3. clear module.info cache
 <pre>
 $ rm /etc/webmin/module.infos.cache
 </pre>
 
-Step4. web page
+step4. web page
 ![link image](https://github.com/ivan0124/my-study/blob/master/image/webmin_20160912_1.png)
