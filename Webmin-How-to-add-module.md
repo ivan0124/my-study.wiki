@@ -9,3 +9,6 @@ step2. write `step1` module.info's `category=test` to `/lang/en`. so add below i
 <pre>
 category_test=Test
 </pre>
+
+Step3. web page
+![link image](https://github.com/ivan0124/my-study/blob/master/image/webmin_20160912_1.png)
