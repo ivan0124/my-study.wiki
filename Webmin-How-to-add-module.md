@@ -1,4 +1,4 @@
-step1. module.info
+step1. modify `module.info`
 <pre>
 desc=TEST TITLE 1
 category=test
