@@ -8,3 +8,5 @@ In C:\Windows\SysWOW64\
 <pre>
 C:\Program Files (x86)\Advantech\RMM3.1\NonServiceStart
 </pre>
+
+3. How to stop agent service
