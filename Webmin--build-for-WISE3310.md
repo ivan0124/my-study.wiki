@@ -16,12 +16,12 @@ MACHINE ??= 'imx6qwise3310'
 ...
 </pre>
 
-4.setup environment
+4. setup environment
 <pre>
 $ source ./setup-environment
 </pre>
 
-5.build webmin
+5. build webmin
 <pre>
 $ cd ~/fsl-release-bsp/build
 $ bitbake webmin
