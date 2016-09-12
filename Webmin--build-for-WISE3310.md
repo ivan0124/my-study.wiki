@@ -9,7 +9,7 @@ $ cd ./fsl-release-bsp
 $ source fsl-setup-release.sh -b build -e x11
 </pre>
 
-3. modify `./fsl-release-bsp/build/conf/local.conf` to build WIES3310.content as below.
+3. modify `./fsl-release-bsp/build/conf/local.conf` as `imx6qwise3310` to build WIES-3310.
 <pre>
 ...
 MACHINE ??= 'imx6qwise3310'
