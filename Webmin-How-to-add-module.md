@@ -1,3 +1,3 @@
-1. module_info.info
+1. module.info
 <pre>
 </pre>
