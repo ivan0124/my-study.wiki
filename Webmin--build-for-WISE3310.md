@@ -15,3 +15,8 @@ $ source fsl-setup-release.sh -b build -e x11
 MACHINE ??= 'imx6qwise3310'
 ...
 </pre>
+
+4.setup environment
+<pre>
+$ source ./setup-environment
+</pre>
