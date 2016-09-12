@@ -5,5 +5,6 @@ $ svn co https://172.20.2.44/svn/essrisc/iMX6/Linux/Gateway/WISE-3310/fsl-yocto-
 
 2. generate build folder
 <pre>
-$ source 
-</pre>fsl-setup-release.sh -b build -e x11
+$ cd ./fsl-release-bsp
+$ source fsl-setup-release.sh -b build -e x11
+</pre>
