@@ -2,3 +2,7 @@
 <pre>
 $ cd ~/fsl-release-bsp/build/tmp/deploy/rpm/cortexa9hf_vfp_neon/
 </pre>
+2. build log files
+<pre>
+$ cd ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0/temp/
+</pre>
