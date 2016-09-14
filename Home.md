@@ -3,6 +3,7 @@ Welcome to the my-study wiki!
 * [[How to install Node-Red]]
 * [[CAgentIoT project]]
 * [[WISE_IOT project]]
+* [[WISE-3310]]
 * [[Webmin]]
 * [autotool](https://github.com/ivan0124/my-study/blob/master/autotool_hello/README.md)
 * [[How to install NFS server and share directory to WISE-3310 board]]
