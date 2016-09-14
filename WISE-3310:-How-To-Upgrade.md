@@ -1,10 +1,10 @@
-1. build `bootup SD card`: [[WISE-3310: How to build bootup SD card]]
+1. build `boot up SD card`: [[WISE-3310: How to build bootup SD card]]
 
-2. insert `bootup SD card` to WISE-3310
+2. insert `boot up SD card` to boot up WISE-3310
 
 3. login to WISE-3310: root/
 
-4. Copy `bootup SD card` to WISE-3310 `MMC block`
+4. Copy `boot up SD card` to WISE-3310 `MMC block`
 <pre>
 $ cd /mk_inand
 $ ./mksd-linux.sh /dev/mmcblk0
