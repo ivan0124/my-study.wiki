@@ -1,0 +1,1 @@
+1. build bootup SD card: [[WISE-3310: How to build bootup SD card]]
