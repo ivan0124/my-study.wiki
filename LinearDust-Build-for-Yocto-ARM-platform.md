@@ -22,3 +22,5 @@ $ ./configure --host=arm-poky-linux-gnueabi
 <pre>
 $ make
 </pre>
+
+6. output 6 binarys (`savedustwsn`, `resetdustwsn`, `restoredustwsn`, `exchangedustwsn`, `listmote`, `nrdustwsn`)
