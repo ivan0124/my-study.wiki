@@ -23,9 +23,9 @@ MACHINE ??= 'imx6qwise3310'
 ...
 </pre>
 
-5. setup environment
+5. setup environment (specify build folder)
 <pre>
-$ source ./setup-environment
+$ source ./setup-environment build
 </pre>
 
 6. build webmin
