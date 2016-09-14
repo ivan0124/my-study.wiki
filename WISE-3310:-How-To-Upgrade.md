@@ -9,3 +9,5 @@
 $ cd /mk_inand
 $ ./mksd-linux.sh /dev/mmcblk0
 </pre>
+
+5. remove `boot up SD card` and reboot
