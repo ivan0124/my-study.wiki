@@ -15,5 +15,5 @@ cpan[2]> make Persistent::Memory
 
 4. install `Persistent::Memory` module
 <pre>
-cpan[2]> install Persistent::Memory
+cpan[3]> install Persistent::Memory
 </pre>
