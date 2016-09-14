@@ -6,7 +6,7 @@ $ cd ./savedustconfig
 $ source yocto_arm_env
 </pre>
  
-3. `yocto_arm_env` content:
+3. `yocto_arm_env` script content:
 <pre>
 source /opt/poky/1.5.3/environment-setup-cortexa9hf-vfp-neon-poky-linux-gnueabi
 export ROOTFS=`${CC} -print-sysroot`
