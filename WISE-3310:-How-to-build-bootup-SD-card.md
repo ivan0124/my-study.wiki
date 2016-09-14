@@ -1,4 +1,4 @@
-1. download `USB Image tool`: https://pcrookie.com/?p=788
+1. download `USB Image tool` (on Windows): https://pcrookie.com/?p=788
 
 2. get image from here (ex: 3310LIV344J_DualQuad_2016-09-02.img.gz):
 
