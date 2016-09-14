@@ -11,3 +11,8 @@ $ cd ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/web
 <pre>
 $ cd ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0/package/
 </pre>
+
+4. How to install RPM
+<pre>
+rpm -ivh --replacepkgs xxxx.rpm 
+</pre>
