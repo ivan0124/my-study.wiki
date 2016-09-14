@@ -14,5 +14,10 @@ $ cd ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/web
 
 4. How to install RPM
 <pre>
-rpm -ivh --replacepkgs xxxx.rpm 
+$ rpm -ivh --replacepkgs xxxx.rpm 
+</pre>
+
+5. How to extract RPM to files without install
+<pre>
+$ rpm2cpio xxxx.rpm | cpio -idmv
 </pre>
