@@ -17,7 +17,7 @@ $ cd ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/web
 $ rpm -ivh --replacepkgs xxxx.rpm 
 </pre>
 
-5. How to extract RPM to files without install
+5. How to extract RPM files without install
 <pre>
 $ rpm2cpio xxxx.rpm | cpio -idmv
 </pre>
