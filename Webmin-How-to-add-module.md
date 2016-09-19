@@ -1,3 +1,8 @@
+step0. module location:
+<pre>
+$ cd ~/fsl-release-bsp/sources/meta-advantech/recipes-webadmin/webmin/webmin/factorydefault
+</pre>
+
 step1. modify `module.info`
 <pre>
 desc=TEST TITLE 1
