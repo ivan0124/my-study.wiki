@@ -15,7 +15,7 @@ export CONF_FLAGS=--host=arm-poky-linux-gnueabi
 
 4. generate Makefile for Yocto ARM
 <pre>
-$ ./configure --host=arm-poky-linux-gnueabi
+$ ./configure --host=arm-poky-linux-gnueabi --enable-serialmux=no
 </pre>
 
 5. build code
