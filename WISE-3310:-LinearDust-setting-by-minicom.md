@@ -1,11 +1,16 @@
 1. login to WISE-3310
 2. check API, CLI com port name
 
-![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_2.png)
+   ![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_2.png)
 
 3. launch `minicom -s` and set parameters as below.
 
-![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_1.png)
+   ![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_1.png)
+
+4. check WISE-3310 WSN network ID
+   
+   ![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_3.png)
+   
 
 
 
