@@ -10,6 +10,8 @@
 4. check WISE-3310 WSN network ID
    
    ![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_3.png)
+
+   ![link image](https://github.com/ivan0124/my-study/blob/master/image/minicom_20160920_4.jpg)
    
 
 
