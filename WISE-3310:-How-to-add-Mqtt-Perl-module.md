@@ -13,7 +13,7 @@ $ source setup-environment build
 $ bitbake libnet-mqtt-perl
 </pre>
 
-4. get rpm file
+4. get rpm file `libnet-mqtt-perl-1.21-r1.cortexa9hf_vfp_neon.rpm`
 <pre>
 $ cd ~/fsl-release-bsp/build/tmp/deploy/rpm/cortexa9hf_vfp_neon/
 </pre>
