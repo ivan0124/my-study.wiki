@@ -13,7 +13,12 @@ cpan[1]> get Persistent::Memory
 cpan[2]> make Persistent::Memory
 </pre>
 
-4. install `Persistent::Memory` module
+4. test `Persistent::Memory` module
 <pre>
-cpan[3]> install Persistent::Memory
+cpan[3]> test Persistent::Memory
+</pre>
+
+5. install `Persistent::Memory` module
+<pre>
+cpan[4]> install Persistent::Memory
 </pre>
