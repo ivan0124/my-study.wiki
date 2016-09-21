@@ -8,7 +8,7 @@ $ cd ~/fsl-release-bsp
 $ source setup-environment build
 </pre>
 
-3. build libnet-mqtt-perl_1.21 moudle
+3. build `libnet-mqtt-perl_1.21` moudle
 <pre>
 $ bitbake libnet-mqtt-perl
 </pre>
