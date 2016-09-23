@@ -3,6 +3,7 @@ Welcome to the my-study wiki!
 * [[How to install Node-Red]]
 * [[CAgentIoT project]]
 * [[WISE_IOT project]]
+* [[Nodejs RestAPIServ project]]
 * [[WISE-3310]]
 * [[Webmin]]
 * [[How to build LinearDust source code]]
