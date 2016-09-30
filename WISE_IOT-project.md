@@ -2,5 +2,6 @@
 * [[How to setup NFS server and share directory on Ubuntu 14.04 ]]
 * [[How to build code]]
 * [[WISE-IOT How to install build result on Linux x86 ]]
+* [[WISE-IOT How to test on Linux x86 ]]
 * [[Config file path ]]
 * [[Source code path ]]
