@@ -4,6 +4,7 @@ Welcome to the my-study wiki!
 * [[How to use Docker]]
 * [[CAgentIoT project]]
 * [[WISE_IOT project]]
+* [Nodejs_WiseSnail_Simulator](https://github.com/ivan0124/my-study/tree/master/nodejs_wisesnail)
 * [[Nodejs RestAPIServ project]]
 * [[WISE-3310]]
 * [[Webmin]]
