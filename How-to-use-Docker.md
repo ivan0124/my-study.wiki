@@ -1,4 +1,4 @@
-- list all docker images
+- List all docker images
 <pre>
 $ sudo docker images
 </pre>
