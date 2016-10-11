@@ -15,5 +15,5 @@ $ docker start -ai eis_api_dev
 
 - remove docker name
 <pre>
-$ docker rm -ai eis_api_dev
+$ docker rm  eis_api_dev
 </pre>
