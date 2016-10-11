@@ -7,3 +7,8 @@ $ sudo docker images
 <pre>
 $ sudo docker run -it --name eis_api_dev -v $PWD:/home/adv:rw -p 3000:3000 eis/restapi_dev
 </pre>
+
+- re-enter docker image which specify name as `eis_api_dev`
+<pre>
+$ docker start -ai eis_api_dev
+</pre>
