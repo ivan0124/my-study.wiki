@@ -12,3 +12,8 @@ $ sudo docker run -it --name eis_api_dev -v $PWD:/home/adv:rw -p 3000:3000 eis/r
 <pre>
 $ docker start -ai eis_api_dev
 </pre>
+
+- remove docker name
+<pre>
+$ docker rm -ai eis_api_dev
+</pre>
