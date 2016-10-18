@@ -38,3 +38,8 @@ $ bitbake webmin
 <pre>
 ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0
 </pre>
+
+8. webmin build result - `package` folder. so we know webmin is installed in `/usr/lib/webmin/webmin`
+<pre>
+~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0/package
+</pre>
