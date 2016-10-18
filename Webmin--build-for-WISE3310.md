@@ -33,3 +33,8 @@ $ source ./setup-environment build
 $ cd ~/fsl-release-bsp/build
 $ bitbake webmin
 </pre>
+
+7. build result
+<pre>
+~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0
+</pre>
