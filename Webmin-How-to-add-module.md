@@ -3,6 +3,11 @@ step0. module location:
 $ cd ~/fsl-release-bsp/sources/meta-advantech/recipes-webadmin/webmin/webmin/factorydefault
 </pre>
 
+step0. create folder `myTest`. and add myTest in `/etc/webmin/webmin.acl`
+<pre>
+$ vi /etc/webmin/webmin.acl
+</pre>
+
 step1. modify `module.info`
 <pre>
 desc=TEST TITLE 1
