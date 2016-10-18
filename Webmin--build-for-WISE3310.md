@@ -34,7 +34,7 @@ $ cd ~/fsl-release-bsp/build
 $ bitbake webmin
 </pre>
 
-7. build result
+7. build result ( ex: webmin )
 <pre>
 ~/fsl-release-bsp/build/tmp/work/cortexa9hf-vfp-neon-poky-linux-gnueabi/webmin/1.620-r0
 </pre>
