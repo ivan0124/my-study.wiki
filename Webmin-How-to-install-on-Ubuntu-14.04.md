@@ -35,6 +35,7 @@ http://localhost:10000
 https://localhost:10000
 </pre>
 
+#Config file path
 Webmin module 新增的路徑
 <pre>
 $ cd /usr/share/webmin
