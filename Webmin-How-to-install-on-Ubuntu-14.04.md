@@ -45,3 +45,8 @@ $ cd /usr/share/webmin
 <pre>
 $ /var/webmin/module.info.cache
 </pre>
+
+set module ACL
+<pre>
+$ vi /etc/webmin/webmin.acl
+</pre>
