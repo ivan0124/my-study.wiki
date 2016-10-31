@@ -1,3 +1,4 @@
+* [[Webmin-How to install on Ubuntu 14.04]]
 * [[Webmin-How to add module]]
 * [[Webmin-How to build]]
 * [[Webmin-Build Result]]
