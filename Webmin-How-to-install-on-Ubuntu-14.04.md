@@ -33,3 +33,13 @@ http://localhost:10000
 或
 https://localhost:10000
 </pre>
+
+Webmin module 新增的路徑
+<pre>
+$ cd /usr/share/webmin
+</pre>
+
+`module.infos.cache` 路徑
+<pre>
+$ /var/webmin/module.info.cache
+</pre>
