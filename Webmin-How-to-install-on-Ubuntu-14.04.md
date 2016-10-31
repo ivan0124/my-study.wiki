@@ -1,3 +1,4 @@
+#How to install
 首先加入 Webmin 官方 repository, 開啟檔案 `/etc/apt/sources.list`
 <pre>
 $ vi /etc/apt/sources.list
