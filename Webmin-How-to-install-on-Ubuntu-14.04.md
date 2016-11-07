@@ -51,7 +51,13 @@ set module ACL
 $ vi /etc/webmin/webmin.acl
 </pre>
 
-restart webmin
+Restart webmin
 <pre>
 $ /etc/init.d/webmin restart
 </pre>
+
+Webmin main process
+<pre>
+$ vi /usr/share/webmin/miniserv.pl
+</pre>
+
