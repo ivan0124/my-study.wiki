@@ -61,3 +61,8 @@ Webmin main process
 $ vi /usr/share/webmin/miniserv.pl
 </pre>
 
+Webmin main process read below config
+<pre>
+$ vi /etc/webmin/miniserv.conf
+</pre>
+
