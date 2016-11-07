@@ -50,3 +50,8 @@ set module ACL
 <pre>
 $ vi /etc/webmin/webmin.acl
 </pre>
+
+restart webmin
+<pre>
+$ /etc/init.d/webmin restart
+</pre>
