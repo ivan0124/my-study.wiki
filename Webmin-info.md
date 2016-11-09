@@ -13,3 +13,8 @@ $ /etc/webmin/miniserv.conf
 <pre>
 $ /usr/lib/webmin/webmin/miniserv.pl
 </pre>
+
+4. Ubuntu 14.04 webmin main program
+<pre>
+$ /usr/share/webmin/miniserv.pl
+</pre>
