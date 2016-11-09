@@ -8,3 +8,8 @@ $ /etc/init.d/webmin restart
 $ ps aux | grep miniserv.pl
 $ /etc/webmin/miniserv.conf
 </pre>
+
+3. wise-3310 webmin main program
+<pre>
+$ /usr/lib/webmin/webmin/miniserv.pl
+</pre>
