@@ -4,3 +4,4 @@
 * [[Webmin-Build Result]]
 * [[Webmin-WISE Cloud Setting]]
 * [[Webmin-WebminCore module]]
+* [[Webmin info]]
