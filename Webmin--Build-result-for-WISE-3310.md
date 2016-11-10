@@ -1,4 +1,4 @@
-1. RPM location
+1. RPM location (ex: webmin main program: `webmin-1.620-r0.cortexa9hf_vfp_neon.rpm`)
 <pre>
 $ cd ~/fsl-release-bsp/build/tmp/deploy/rpm/cortexa9hf_vfp_neon/
 </pre>
