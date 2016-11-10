@@ -16,6 +16,11 @@ $ /etc/webmin/miniserv.conf
 ~/fsl-release-bsp/sources/meta-advantech/recipes-webadmin/webmin/webmin/`
 </pre>
 
+`webmin_1.620.bbappend` is located in:
+<pre>
+~/fsl-release-bsp/sources/meta-advantech/recipes-webadmin/webmin/webmin/`
+</pre>
+
 4. wise-3310 webmin main program
 <pre>
 $ /usr/lib/webmin/webmin/miniserv.pl
