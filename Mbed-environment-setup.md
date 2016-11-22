@@ -6,27 +6,27 @@ Mbed arm gcc : https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q3-update
 $ pip install mbed-cli
 </pre>
 
-2.
+2. check supported compile
 <pre>
 $ mbed compile --supported
 </pre>
 
-3.
+3. set target platform
 <pre>
 $ mbed target K64F
 </pre>
 
-4.
+4. set toolchain
 <pre>
 $ mbed toolchain GCC_ARM
 </pre>
 
-5.
+5. build code 
 <pre>
 $ mbed test --compile
 </pre>
 
-6. 
+6. run code on board
 <pre>
 $ mbed test --run -n mbed-os-tests-mbedmicro-rtos-mbed-timer
 </pre>
