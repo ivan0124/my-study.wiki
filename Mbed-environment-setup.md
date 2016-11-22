@@ -25,3 +25,8 @@ $ mbed toolchain GCC_ARM
 <pre>
 $ mbed test --compile
 </pre>
+
+6. 
+<pre>
+$ mbed test --run -n mbed-os-tests-mbedmicro-rtos-mbed-timer
+</pre>
