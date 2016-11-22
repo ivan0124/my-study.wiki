@@ -1,4 +1,4 @@
-# Install below dependency tools
+# Install below dependency tools (windows platform)
 Python 2.7 :https://www.python.org/downloads/release/python-2711/
 
 Git: https://git-scm.com/download/win
