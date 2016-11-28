@@ -285,3 +285,15 @@ topic: /cagent/admin/\<agentID\>/deviceinfo
 	}
 }
 ```
+
+# HDD ML predict result format 
+Topic: /ML_HDD/<deviceID>/predict_result
+```json
+{
+    "HDD_data": 
+    {
+         "HealthStatus" : 0
+    },
+    SessionID: 12345
+}
+```
