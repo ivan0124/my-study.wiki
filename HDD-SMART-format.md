@@ -294,6 +294,5 @@ Topic: /ML_HDD/<deviceID>/predict_result
     {
          "HealthStatus" : 0
     },
-    SessionID: 12345
 }
 ```
