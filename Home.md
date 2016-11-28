@@ -24,3 +24,4 @@ Welcome to the my-study wiki!
 * [Machine Learning Advantech SLP Node-Red example](https://github.com/ivan0124/my-study/tree/master/NodeRed_Advantech_SLP_ML)
 * [[How to start TensorBoard]]
 * [[Mbed environment setup]]
+* [[HDD SMART format]]
