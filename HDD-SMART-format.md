@@ -1,3 +1,6 @@
+#HDD S.M.A.R.T format definition
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+
 ```json
 {
 	"susiCommData": {
