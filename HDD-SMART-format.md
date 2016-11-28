@@ -7,7 +7,7 @@ link: http://www.hdsentinel.com/smart/index.php
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/20161128_SMART_format_2.png)
 
 #HDD S.M.A.R.T Advan JSON format example
-topic: /cagent/admin/\<agentID\>/deviceinfo
+Topic: /cagent/admin/\<agentID\>/deviceinfo
 
 ```json
 {
