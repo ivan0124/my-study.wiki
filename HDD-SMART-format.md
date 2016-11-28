@@ -1,5 +1,5 @@
 #HDD S.M.A.R.T format definition
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20161128_SMART_format_1.png)
 
 ```json
 {
