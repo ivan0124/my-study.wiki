@@ -287,7 +287,7 @@ topic: /cagent/admin/\<agentID\>/deviceinfo
 ```
 
 # HDD ML predict result format 
-Topic: /ML_HDD/<deviceID>/predict_result
+Topic: /ML_HDD/\<deviceID\>/predict_result
 ```json
 {
     "HDD_data": 
