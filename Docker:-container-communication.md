@@ -14,10 +14,26 @@ $sudo docker run --network=my-net -it --name hdd_failure_predict_service eis/hdd
 $sudo docker run --network=my-net -it --name mqtt eis/mqtt
 </pre>
 
-# Container communicate by host name
+# Container-to-Container communicate by container and network name
 * ex: in container `hdd_failure_predict_service`, ping to container `mqtt`
 <pre>
 $ ping mqtt.my-net
 </pre>
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/20161130_docker1.png)
+
+# Host-to-Container communicate by IP
+* get container ID
+<pre>
+$ sudo docker ps
+</pre> 
+
+* using `container ID` to get container IP
+<pre>
+$ sudo docker inspect <container ID>
+</pre>
+
+* Host ping container
+<pre>
+$ ping 172.18.0.3
+</pre>
