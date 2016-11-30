@@ -10,3 +10,9 @@ $ sudo docker network create -d bridge my-net
 $sudo docker run --network=my-net -it --name hdd_failure_predict_service eis/hdd_failure_predict_service
 $sudo docker run --network=my-net -it --name mqtt eis/mqtt
 </pre>
+
+# Container communicate by host name
+* ex: in container `hdd_failure_predict_service`, ping to container `mqtt`
+<pre>
+$ ping mqtt.my-net
+</pre>
