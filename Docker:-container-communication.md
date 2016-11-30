@@ -4,7 +4,7 @@
 $ sudo docker network create -d bridge my-net
 </pre>
 
-# 111
+# Containers join to user-defined network
 * Using `--network=my-net` to join network. Containers name: `hdd_failure_predict_service`, `mqtt`
 <pre>
 $sudo docker run --network=my-net -it --name hdd_failure_predict_service eis/hdd_failure_predict_service
