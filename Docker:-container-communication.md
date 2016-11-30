@@ -28,10 +28,14 @@ $ ping mqtt.my-net
 $ sudo docker ps
 </pre> 
 
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20161130_docker2.png)
+
 * using `container ID` to get container IP
 <pre>
 $ sudo docker inspect <container ID>
 </pre>
+
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20161130_docker3.png)
 
 * Host ping container IP
 <pre>
