@@ -33,7 +33,7 @@ $ sudo docker ps
 $ sudo docker inspect <container ID>
 </pre>
 
-* Host ping container
+* Host ping container IP
 <pre>
 $ ping 172.18.0.3
 </pre>
