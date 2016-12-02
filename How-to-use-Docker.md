@@ -1,3 +1,6 @@
+- use `Docker Hub` to build images
+![result link](https://github.com/ivan0124/my-study/blob/master/image/docker_20161202_5.png)
+
 - List all docker images
 <pre>
 $ sudo docker images
