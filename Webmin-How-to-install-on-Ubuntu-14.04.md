@@ -36,7 +36,7 @@ https://localhost:10000
 </pre>
 
 #Config file path
-Webmin module 新增的路徑
+Webmin module 的目錄放置此路徑下.
 <pre>
 $ cd /usr/share/webmin
 </pre>
