@@ -10,4 +10,4 @@ Using `OTAPackager-1.0.5.exe` to pack scripts `deploy_hdd_failure_predict_contai
 
 You can get `OTAPackager-1.0.5.exe` from here `\\eossfs\share\SUSIAccess\OTA-SUE`
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20161207_OTA_packager.png)
