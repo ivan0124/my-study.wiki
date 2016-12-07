@@ -6,3 +6,4 @@ Step2. Upload OTA package to FTP server
 Step3. Trigger OTA Upgrade 
 
 # How to Pack OTA package
+Using `OTAPackager-1.0.5.exe` to pack scripts `deploy_hdd_failure_predict_container.sh`
