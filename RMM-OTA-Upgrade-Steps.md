@@ -18,3 +18,7 @@ Upload OTA package through RMM server
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/20171207_UploadOTA_1.png)
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/20171207_UploadOTA_2.png)
+
+# How to Trigger OTA Upgrade 
+
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20161207_Trigger_OTA.png)
