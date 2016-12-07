@@ -1,5 +1,6 @@
 Welcome to the my-study wiki!
 * [[MQTT]]
+* [[RMM OTA Upgrade Steps]]
 * [[How to install Node-Red]]
 * [[How to use git]]
 * [[How to use Docker]]
