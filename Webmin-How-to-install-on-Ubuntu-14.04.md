@@ -43,7 +43,7 @@ $ cd /usr/share/webmin
 
 `module.infos.cache` 路徑
 <pre>
-$ /var/webmin/module.info.cache
+$ /var/webmin/module.infos.cache
 </pre>
 
 set module ACL
