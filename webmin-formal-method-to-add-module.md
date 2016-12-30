@@ -7,6 +7,6 @@ Step2. select `Webmin Modules`
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/webmin_module_sample/images/webmin_20161230_1.png)
 
-Step3. 
+Step3. install module
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/webmin_module_sample/images/webmin_20161230_2.png)
