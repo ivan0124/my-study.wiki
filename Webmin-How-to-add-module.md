@@ -1,3 +1,6 @@
+* [[ webmin formal method to add module ]]
+* [[ webmin manual method to add module ]]
+
 step0. module location:
 <pre>
 $ cd ~/fsl-release-bsp/sources/meta-advantech/recipes-webadmin/webmin/webmin/factorydefault
