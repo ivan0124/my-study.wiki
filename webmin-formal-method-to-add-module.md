@@ -1,4 +1,4 @@
-Step1. packaging your module. ( ex: advan_wsn_setting module )
+Step1. packaging your module. ( ex: [advan_wsn_setting](https://github.com/ivan0124/my-study/tree/master/webmin_module_sample/advan_wsn_setting) module )
 <pre>
 $ tar cvzf advan_wsn_setting.wbm.gz advan_wsn_setting
 </pre>
