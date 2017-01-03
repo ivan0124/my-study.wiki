@@ -1,3 +1,8 @@
+0. wise-3310 webmin 
+<pre>
+account/pass:admin/admin
+</pre>
+
 1. how to restart webmin
 <pre>
 $ /etc/init.d/webmin restart
