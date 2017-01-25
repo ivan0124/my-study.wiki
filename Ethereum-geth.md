@@ -11,7 +11,7 @@ Step1. launch a `node1` with private network id `12345`
 $ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60301 --rpcport 8101 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
 </pre>
 
-Step2. find out `node1` url by using instruction `admin.nodeInfo.enode`
+Step2. find out `node1` node url by using instruction `admin.nodeInfo.enode` in `geth` console mode
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_1.png)
 
