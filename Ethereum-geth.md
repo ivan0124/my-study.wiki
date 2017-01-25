@@ -1,8 +1,18 @@
-Step1. launch a node with private network id 12345
+Step1. launch a `node1` with private network id `12345`
 <pre>
-geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 30302 --rpcport 8102 --datadir ~/tmp  console 2>> ~/tmp/tmp.log
+$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60301 --rpcport 8101 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
 </pre>
 
-Step2. 
+Step2. launch a `node2` with private network id `12345`
+<pre>
+$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60302 --rpcport 8102 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
+</pre>
+
+Step3. in `node2` console, use below instruction to connect to `node1` where IP is `172.22.212.119`
+<pre>
+$ admin.addPeer("enode://ffead9cb44660a484e276ea04975c41e8b73d2b273a5208b1acad66887b401a9c1a004f776145a337b9f25a2a711bbdf715f96c3f86e4483a246b9e0aa22e0e0@172.22.212.119:60301")
+</pre>
+
+Step3. 
 
 https://github.com/ethereum/go-ethereum/wiki/Setting-up-private-network-or-local-cluster
