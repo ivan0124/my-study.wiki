@@ -9,7 +9,7 @@ $ sudo apt-get install ethereum
 
 Step1. launch a `node1` with private network id `12345`
 <pre>
-$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60301 --rpcport 8101 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
+$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60301 --rpcport 8101 --datadir ~/tmp  console 2>> ~/tmp/tmp.log
 </pre>
 
 Step2. find out `node1` node url by using instruction `admin.nodeInfo.enode` in `geth` console mode
@@ -18,7 +18,7 @@ Step2. find out `node1` node url by using instruction `admin.nodeInfo.enode` in 
 
 Step3. launch a `node2` with private network id `12345`
 <pre>
-$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60302 --rpcport 8102 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
+$ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60302 --rpcport 8102 --datadir ~/tmp  console 2>> ~/tmp/tmp.log
 </pre>
 
 Step4. in `node2` console, use below instruction to connect to `node1` where IP is `172.22.212.119`, node url is from `Step2`
