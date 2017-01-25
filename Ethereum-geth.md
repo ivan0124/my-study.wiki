@@ -1,3 +1,4 @@
+* [[How to setup private network]]
 # How to setup private network
 Step0. install `geth`
 <pre>
