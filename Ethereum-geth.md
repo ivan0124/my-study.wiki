@@ -1,3 +1,11 @@
+Step0. install `geth`
+<pre>
+$ sudo apt-get install software-properties-common
+$ sudo add-apt-repository -y ppa:ethereum/ethereum
+$ sudo apt-get update
+$ sudo apt-get install ethereum
+</pre>
+
 Step1. launch a `node1` with private network id `12345`
 <pre>
 $ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60301 --rpcport 8101 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
