@@ -1,4 +1,4 @@
-* [[How to create account]]
+* [[How to create first chain block]]
 * [[How to setup private network]]
 * CustomGensis.json
 <pre>
