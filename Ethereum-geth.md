@@ -5,7 +5,7 @@ $ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --por
 
 Step2. find out `node1` url by using instruction `admin.nodeInfo.enode`
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_1.png)
 
 Step3. launch a `node2` with private network id `12345`
 <pre>
