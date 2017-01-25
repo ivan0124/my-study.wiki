@@ -1,16 +1,16 @@
-- create new account
+Step1. create new account
 <pre>
 $ geth --datadir="/home/ivan/tmp/chain_data" account new
 </pre>
 
-- get account address
+Step2. get account address
 <pre>
 $ geth --datadir="/home/ivan/tmp/chain_data" account list
 </pre>
 
  ![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_3.png)
 
-- Add the following command to your `CustomGenesis.json` file:
+Step3. Add the following command to your `CustomGenesis.json` file:
 <pre>
 "alloc":
 { 
@@ -37,8 +37,12 @@ $ geth --datadir="/home/ivan/tmp/chain_data" account list
 }
 </pre>
 
-- create first block again: [[How to create first chain block]]
+Step4. create first block again: [[How to create first chain block]]
 
-- check account balance
+Step5. check account balance
+<pre>
+> primary = eth.accounts[0];
+> balance = web3.fromWei(eth.getBalance(primary), "ether");
+</pre>
 
  ![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_4.png)
