@@ -5,6 +5,8 @@ $ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --por
 
 Step2. find out `node1` url by using instruction `admin.nodeInfo.enode`
 
+![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+
 Step3. launch a `node2` with private network id `12345`
 <pre>
 $ geth --fast --cache 512 --ipcpath ~/.ethereum/geth.ipc --networkid 12345 --port 60302 --rpcport 8102 --datadir ~/tmp  console 2>> ~/tmp/tmp.logconsole 2>> ~/tmp/tmp.log
