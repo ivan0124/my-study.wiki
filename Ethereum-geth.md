@@ -1,3 +1,4 @@
+# How to setup private network
 Step0. install `geth`
 <pre>
 $ sudo apt-get install software-properties-common
@@ -24,6 +25,8 @@ Step4. in `node2` console, use below instruction to connect to `node1` where IP 
 <pre>
 $ admin.addPeer("enode://ffead9cb44660a484e276ea04975c41e8b73d2b273a5208b1acad66887b401a9c1a004f776145a337b9f25a2a711bbdf715f96c3f86e4483a246b9e0aa22e0e0@172.22.212.119:60301")
 </pre>
+
+![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_1.png)
 
 Step5. in `node2` console, use below instruction to disconnect from `node1` where IP is `172.22.212.119`, node url is from `Step2`
 <pre>
