@@ -1,3 +1,8 @@
+- generate chain block data in `/home/ivan/tmp/chain_data` by using `CustomGenesis.json`
+<pre>
+$ geth --datadir="/home/ivan/tmp/chain_data" init ./CustomGenesis.json
+</pre>
+
 * CustomGensis.json
 <pre>
 {
