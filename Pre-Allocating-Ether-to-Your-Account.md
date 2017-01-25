@@ -38,3 +38,7 @@ $ geth --datadir="/home/ivan/tmp/chain_data" account list
 </pre>
 
 - create first block again: [[How to create first chain block]]
+
+- check account balance
+
+ ![result link](https://github.com/ivan0124/my-study/blob/master/image/blockchain_20170125_4.png)
