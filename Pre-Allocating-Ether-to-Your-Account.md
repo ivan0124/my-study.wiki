@@ -35,5 +35,6 @@ $ geth --datadir="/home/ivan/tmp/chain_data" account list
       { "balance": "20000000000000000000" }
     }
 }
-
 </pre>
+
+- create first block again: [[How to create first chain block]]
