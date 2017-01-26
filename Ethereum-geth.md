@@ -14,3 +14,5 @@ geth --mine --datadir="/home/ivan/tmp" -rpccorsdomain "*" --ipcapi "admin,eth,mi
 eth.getBlock("pending").transactions.length
 
 eth.blockNumber
+
+https://ethereum.gitbooks.io/frontier-guide/content/testing_contracts_and_transactions.html
