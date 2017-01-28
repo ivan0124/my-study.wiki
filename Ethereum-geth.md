@@ -9,7 +9,7 @@ eth.pendingTransactions
 
 miner.start(1)
 
-geth --mine --datadir="/home/ivan/tmp" -rpccorsdomain "*" --ipcapi "admin,eth,miner" --rpcapi "eth,web3" --etherbase "0x0e245d60b84770a57e9c0a7e8d84926e44f90998" --networkid 12345 -nodiscover -maxpeers 5 --minerthreads 1 console
+geth --mine --datadir="/home/ivan/tmp" -rpccorsdomain "*" --ipcapi "admin,eth,miner" --rpcapi "eth,web3" --etherbase "0x0e245d60b84770a57e9c0a7e8d84926e44f90998" --networkid 123457783 -nodiscover -maxpeers 5 --minerthreads 1 console
 
 eth.getBlock("pending").transactions.length
 
