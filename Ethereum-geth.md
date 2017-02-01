@@ -36,3 +36,5 @@ checkWork();
 </pre>
 
 https://ethereum.gitbooks.io/frontier-guide/content/testing_contracts_and_transactions.html
+
+http://hypernephelist.com/2016/05/30/deploying-a-private-Ethereum-blockchain.html
