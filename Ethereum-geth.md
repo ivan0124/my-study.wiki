@@ -35,6 +35,8 @@ eth.filter("pending", function(err, block) { checkWork(); });
 checkWork();
 </pre>
 
+geth --etherbase '0x32efe2982b8eea38b18127b693709cfa84f75628' --mine console 2>> geth.log
+
 https://ethereum.gitbooks.io/frontier-guide/content/testing_contracts_and_transactions.html
 
 http://hypernephelist.com/2016/05/30/deploying-a-private-Ethereum-blockchain.html
