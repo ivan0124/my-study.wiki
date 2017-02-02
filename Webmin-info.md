@@ -35,3 +35,34 @@ $ /usr/lib/webmin/webmin/miniserv.pl
 <pre>
 $ /usr/share/webmin/miniserv.pl
 </pre>
+
+6. Ubuntu 14.04 Config file path
+Webmin module 的目錄放置此路徑下.
+<pre>
+$ cd /usr/share/webmin
+</pre>
+
+`module.infos.cache` 路徑
+<pre>
+$ /var/webmin/module.infos.cache
+</pre>
+
+set module ACL
+<pre>
+$ vi /etc/webmin/webmin.acl
+</pre>
+
+Restart webmin
+<pre>
+$ /etc/init.d/webmin restart
+</pre>
+
+Webmin main process
+<pre>
+$ vi /usr/share/webmin/miniserv.pl
+</pre>
+
+Webmin main process read below config
+<pre>
+$ vi /etc/webmin/miniserv.conf
+</pre>
