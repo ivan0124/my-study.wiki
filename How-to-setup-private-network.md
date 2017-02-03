@@ -5,6 +5,7 @@ $ sudo apt-get install software-properties-common
 $ sudo add-apt-repository -y ppa:ethereum/ethereum
 $ sudo apt-get update
 $ sudo apt-get install ethereum
+$ sudo apt-get install solc
 </pre>
 
 Step1. launch a `node1` with private network id `12345`
