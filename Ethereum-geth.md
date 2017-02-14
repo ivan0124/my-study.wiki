@@ -4,7 +4,7 @@
 
 geth account new
 
-In console:
+In console to check compiler:
 `eth.getCompilers()` 
 
 personal.unlockAccount(address, "password")
