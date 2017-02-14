@@ -4,6 +4,9 @@
 
 geth account new
 
+In console:
+`eth.getCompilers()` 
+
 personal.unlockAccount(address, "password")
 
 personal.unlockAccount("0x0e245d60b84770a57e9c0a7e8d84926e44f90998", "ivan1943")
