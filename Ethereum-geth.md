@@ -2,6 +2,7 @@
 * [[Pre-Allocating Ether to Your Account]]
 * [[How to setup private network]]
 
+personal.newAccount('ttt')
 personal.unlockAccount(address, "password")
 personal.unlockAccount("0x0e245d60b84770a57e9c0a7e8d84926e44f90998", "ivan1943")
 eth.sendTransaction({from:eth.accounts[0], to:eth.accounts[1], value: web3.toWei(0.05, "ether")})
