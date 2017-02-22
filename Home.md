@@ -1,4 +1,5 @@
 Welcome to the my-study wiki!
+* [[JIRA]]
 * [[MQTT]]
 * [[Ethereum geth]]
 * [[RMM OTA Upgrade Steps]]
