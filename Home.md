@@ -1,5 +1,6 @@
 Welcome to the my-study wiki!
 * [[JIRA]]
+* [[VirtualBox Share Folder]]
 * [[How to convert Markdown file to PDF]]
 * [[MQTT]]
 * [[Ethereum geth]]
