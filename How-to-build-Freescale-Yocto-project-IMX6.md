@@ -34,3 +34,11 @@ $ bitbake core-image-minimal
 and the rootfs completely set up for use on an SD card. you can find .sdcard image in \<build directory\>/tmp/deploy/images 
 
 ![result link](https://github.com/ivan0124/my-study/blob/master/image/20170412_imx6.png)
+
+* Step6: Flashing an SD card image
+<pre>
+$ sudo dd if=<image name>.sdcard of=/dev/sd<partition> bs=1M && sync
+
+ex:
+$　sudo dd if=core-image-minimal-imx6dlsabresd-20170411085351.rootfs.sdcard of=/dev/sdb bs=1M && syn
+</pre>
