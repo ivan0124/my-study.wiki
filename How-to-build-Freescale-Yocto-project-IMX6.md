@@ -33,4 +33,4 @@ $ bitbake core-image-minimal
 * Step5: The .sdcard image contains U-Boot, the kernel
 and the rootfs completely set up for use on an SD card. you can find .sdcard image in <build directory>/tmp/deploy/images 
 
-![result link](https://github.com/ivan0124/MyHandler/blob/master/image/device_relationship.png)
+![result link](https://github.com/ivan0124/my-study/blob/master/image/20170412_imx6.png)
