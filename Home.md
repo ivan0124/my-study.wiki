@@ -1,4 +1,5 @@
 Welcome to the my-study wiki!
+* [[How to build Freescale Yocto project IMX6 ]]
 * [[JIRA]]
 * [[VirtualBox Share Folder]]
 * [[How to convert Markdown file to PDF]]
