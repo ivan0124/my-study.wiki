@@ -40,5 +40,5 @@ and the rootfs completely set up for use on an SD card. you can find .sdcard ima
 $ sudo dd if=<image name>.sdcard of=/dev/sd<partition> bs=1M && sync
 
 ex:
-$　sudo dd if=core-image-minimal-imx6dlsabresd-20170411085351.rootfs.sdcard of=/dev/sdb bs=1M && syn
+$　sudo dd if=core-image-minimal-imx6dlsabresd-20170411085351.rootfs.sdcard of=/dev/sdb bs=1M && sync
 </pre>
