@@ -29,3 +29,8 @@ $ repo sync
 $ MACHINE='imx6dlsabresd' source setup-environment ./build
 $ bitbake core-image-minimal
 </pre>
+
+* Step5: The .sdcard image contains U-Boot, the kernel
+and the rootfs completely set up for use on an SD card. you can find .sdcard image in <build directory>/tmp/deploy/images 
+<pre>
+</pre>
