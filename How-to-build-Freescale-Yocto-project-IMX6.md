@@ -23,3 +23,9 @@ $ cd fsl-release-bsp
 $ repo init -u git://git.freescale.com/imx/fsl-arm-yocto-bsp.git -b imx-4.1.15-1.0.0_ga
 $ repo sync
 </pre>
+
+* Step4: Build Image
+<pre>
+$ MACHINE='imx6dlsabresd' source setup-environment ./build
+$ bitbake core-image-minimal
+</pre>
