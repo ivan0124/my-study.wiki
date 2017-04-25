@@ -32,7 +32,7 @@ $ bitbake core-image-minimal
 
 * Step4-1: If a new terminal window is opened or the machine is rebooted after a build directory is set up
 <pre>
-$ source setup-environment <build-dir>
+$ source setup-environment \<build-dir\>
 </pre>
 
 * Step5: The `.sdcard image` contains U-Boot, the kernel
