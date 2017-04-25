@@ -12,3 +12,5 @@
 <pre>
 $ cp include/configs/mx6sabresd.h include/configs/mx6sabresd_ivan.h
 </pre>
+
+* define `CONFIG_LOADADDR` in `\<UBOOT_DIR\>./include/configs/mx6_common.h`
