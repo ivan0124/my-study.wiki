@@ -30,7 +30,7 @@ $ MACHINE='imx6dlsabresd' source setup-environment ./build
 $ bitbake core-image-minimal
 </pre>
 
-* Step4-1: If a new terminal window is opened or the machine is rebooted after a build directory is set up
+* Step4-1: If a new terminal window is opened or the machine is rebooted after a build directory(e.g. `build`) is set up
 <pre>
 $ source setup-environment build
 </pre>
