@@ -1,0 +1,4 @@
+* Uboot path
+<pre>
+~fsl-release-bsp/build/tmp/work/imx6dlsabresd-poky-linux-gnueabi/u-boot-fslc/v2015.10+gitAUTOINC+1b6aee73e6-r0/git
+</pre>
