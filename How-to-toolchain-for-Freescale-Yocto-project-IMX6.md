@@ -4,3 +4,7 @@
 <pre>
 $ bitbake meta-toolchain
 </pre>
+* Step 3: install `toolchain` by using `poky-glibc-x86_64-meta-toolchain-cortexa9hf-vfp-neon-toolchain-2.0.1.sh`
+<pre>
+$ cd fsl-release-bsp/build/tmp/deploy/sdk
+</pre>
