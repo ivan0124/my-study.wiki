@@ -1,0 +1,1 @@
+* [[How to build Freescale Yocto project IMX6 ]]
