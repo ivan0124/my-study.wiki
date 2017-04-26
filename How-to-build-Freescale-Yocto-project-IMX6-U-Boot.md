@@ -1,4 +1,4 @@
-* metadata layer `meta-fsl-arm`, path is `/home/ivan/fsl-release-bsp/sources/meta-fsl-arm/recipes-bsp/u-boot`
+* metadata layer `meta-fsl-arm`, path is `~/fsl-release-bsp/sources/meta-fsl-arm/recipes-bsp/u-boot`
 <pre>
 $ bitbake u-boot -c clean
 $ bitbake u-boot
