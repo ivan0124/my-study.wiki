@@ -3,3 +3,5 @@
 $ bitbake u-boot -c clean
 $ bitbake u-boot
 </pre>
+
+* Output result path: `~/fsl-release-bsp/build/tmp/deploy/images/imx6dlsabresd`
