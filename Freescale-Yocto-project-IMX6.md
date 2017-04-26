@@ -3,3 +3,4 @@
 * [[How to build Freescale Yocto project IMX6 U-Boot ]]
 * [[How to build Freescale Yocto project IMX6 zImage ]]
 * [[How to build Freescale Yocto project IMX6 rootfs ]]
+* [[How to build .sdcard image ]]
