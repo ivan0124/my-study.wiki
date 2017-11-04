@@ -1,6 +1,6 @@
 1. Update system
-<pre>
+  <pre>
   $ sudo apt-get update
   $ sudo apt-get upgrade
-</pre>
+  </pre>
 2.
