@@ -12,7 +12,7 @@ $sudo pip install --upgrade pip
 <pre>
 $sudo pip  install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
 </pre>
-4. install 
+4. install the Object Detection API library
 <pre>
 $ sudo apt-get install protobuf-compiler python-pil python-lxml
 $ sudo -H pip install jupyter
