@@ -12,3 +12,15 @@ $sudo pip install --upgrade pip
 <pre>
 $sudo pip  install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
 </pre>
+4. install 
+<pre>
+$ sudo apt-get install protobuf-compiler python-pil python-lxml
+$ sudo -H pip install jupyter
+$ sudo -H pip install matplotlib
+$ mkdir protoc_3.3
+$ cd protoc_3.3/
+$ wget wget https://github.com/google/protobuf/releases/download/v3.3.0/protoc-3.3.0-linux-x86_64.zip
+$ chmod 775 protoc-3.3.0-linux-x86_64.zip
+$ unzip protoc-3.3.0-linux-x86_64.zip
+$ /home/humayun/tensorflow/protoc_3.3/bin/protoc object_detection/protos/*.proto --python_out=.
+</pre>
