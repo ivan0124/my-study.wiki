@@ -14,5 +14,5 @@ $sudo apt-get install python-pip python-dev   # for Python 2.7
 </pre>
 4. install TensorFlow (For Python2.7)
 <pre>
-$sudo -H pip https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
+$sudo pip  install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
 </pre>
