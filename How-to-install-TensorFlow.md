@@ -10,7 +10,7 @@ $sudo pip install --upgrade pip
 </pre>
 3. install TensorFlow (For Python2.7)
 <pre>
-$sudo pip  install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.4.0-cp27-none-linux_x86_64.whl
+$sudo pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.1.0-cp27-none-linux_x86_64.whl
 </pre>
 4. install the Object Detection API library
 <pre>
