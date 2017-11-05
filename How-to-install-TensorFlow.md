@@ -29,9 +29,10 @@ $ /home/humayun/tensorflow/protoc_3.3/bin/protoc object_detection/protos/*.proto
 
 AAAA
 <pre>
-$sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk matplotlib
+$sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk
 $sudo -H pip install --upgrade pip
 $sudo -H pip install jupyter
+$sudo -H pip install matplotlib
 #sudo -H pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.1.0-cp27-none-linux_x86_64.whl
 $cd $HOME
 $git clone https://github.com/tensorflow/models
