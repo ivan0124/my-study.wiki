@@ -30,5 +30,11 @@ AAAA
 $sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk matplotlib
 $sudo -H pip install --upgrade pip
 $sudo -H pip install jupyter
+$cd $HOME
 $git clone https://github.com/tensorflow/models
+$cd ~/models/research/
+$protoc object_detection/protos/*.proto --python_out=.
+$export PYTHONPATH=$PYTHONPATH:`pwd`:`pwd`/slim
+$python object_detection/builders/model_builder_test.py
+
 </pre>
