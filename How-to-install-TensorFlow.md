@@ -29,7 +29,7 @@ $ /home/humayun/tensorflow/protoc_3.3/bin/protoc object_detection/protos/*.proto
 
 AAAA
 <pre>
-$sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk
+$sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk git
 $sudo -H pip install --upgrade pip
 $sudo -H pip install jupyter
 $sudo -H pip install matplotlib
