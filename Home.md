@@ -1,4 +1,5 @@
 Welcome to the my-study wiki!
+* [[How to install TensorFlow Object Detection]]
 * [[How to install TensorFlow]]
 * [[Freescale Yocto project IMX6]]
 * [[JIRA]]
