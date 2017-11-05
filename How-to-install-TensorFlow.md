@@ -14,6 +14,8 @@ $sudo pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/
 </pre>
 4. install the Object Detection API library
 <pre>
+$sudo apt-get update
+$sudo apt-get upgrade
 $ sudo apt-get install protobuf-compiler python-pil python-lxml
 $ sudo -H pip install jupyter
 $ sudo -H pip install matplotlib
