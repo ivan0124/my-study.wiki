@@ -24,3 +24,11 @@ $ chmod 775 protoc-3.3.0-linux-x86_64.zip
 $ unzip protoc-3.3.0-linux-x86_64.zip
 $ /home/humayun/tensorflow/protoc_3.3/bin/protoc object_detection/protos/*.proto --python_out=.
 </pre>
+
+AAAA
+<pre>
+$sudo apt-get install python-pip python-dev protobuf-compiler python-pil python-lxml python-tk matplotlib
+$sudo -H pip install --upgrade pip
+$sudo -H pip install jupyter
+$git clone https://github.com/tensorflow/models
+</pre>
