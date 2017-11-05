@@ -1,4 +1,5 @@
-1. Install Package
+This for Ubuntu 16.04
+1. Install Package 
 <pre>
 $sudo apt-get update
 $sudo apt-get upgrade
