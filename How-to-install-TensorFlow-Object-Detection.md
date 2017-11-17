@@ -32,3 +32,7 @@ $python object_detection/builders/model_builder_test.py
 $cd ~/models/research/object_detection
 $jupyter notebook
 </pre>
+7. Change below image to test
+<pre>
+$~/models/research/object_detection/test_images/image1.jpg
+</pre>
