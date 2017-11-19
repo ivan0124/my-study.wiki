@@ -1,4 +1,7 @@
 This for Ubuntu 16.04
+0. reference site:
+https://github.com/tensorflow/models/tree/master/research/object_detection
+
 1. Install Package 
 <pre>
 $sudo apt-get update
